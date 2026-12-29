@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌍 Beijing PM2.5 Air Quality Prediction
+# Beijing PM2.5 Air Quality Prediction
 
 ### Predviđanje koncentracije PM2.5 čestica primenom metoda mašinskog učenja
 
@@ -21,7 +21,7 @@
 **Elektronski fakultet u Nišu**  
 **Master akademske studije – Veštačka inteligencija i mašinsko učenje**
 
-Predmet – Upravljanje i analiza velikih skupova podataka  
+Predmet –Masinsko Ucenje
 Projekat 1
 
 **Autor – Dalibor Rajković**
@@ -55,7 +55,7 @@ Projekat 1
 
 <a id="opis-projekta"></a>
 
-## 1. 🌍 Opis projekta
+## 1. Opis projekta
 
 Zagađenje vazduha predstavlja jedan od značajnih ekoloških problema savremenih urbanih sredina. Posebnu pažnju posvećujemo suspendovanim česticama PM2.5, čiji aerodinamički prečnik iznosi do 2,5 mikrometara.
 
@@ -84,7 +84,7 @@ Projekat obuhvata kompletan postupak obrade podataka, od učitavanja i integraci
 
 <a id="cilj-istrazivanja"></a>
 
-## 2. 🎯 Cilj istraživanja
+## 2. Cilj istraživanja
 
 Osnovni cilj projekta jeste razvoj regresionog modela koji na osnovu trenutno dostupnih meteoroloških parametara, vremenskih i prostornih karakteristika i prethodnih merenja može da predvidi koncentraciju PM2.5 čestica u narednom satu.
 
@@ -114,7 +114,7 @@ gde su
 
 <a id="skup-podataka"></a>
 
-## 3. 📊 Skup podataka
+## 3. Skup podataka
 
 Za realizaciju projekta koristimo **Beijing Multi-Site Air Quality Dataset**, dostupan u okviru repozitorijuma UCI Machine Learning Repository.
 
@@ -153,7 +153,7 @@ Geografske koordinate preuzimamo iz dodatnog naučnog izvora i koristimo ih za i
 
 <a id="opis-atributa"></a>
 
-## 4. 📋 Opis atributa
+## 4. Opis atributa
 
 | Atribut | Značenje | Merna jedinica |
 |---|---|---|
@@ -182,7 +182,7 @@ Tokom obrade podataka formiramo dodatne karakteristike koje opisuju vremensku za
 
 <a id="metodologija"></a>
 
-## 5. ⚙️ Metodologija rada
+## 5. Metodologija rada
 
 Realizaciju projekta organizujemo kroz devet međusobno povezanih faza.
 
@@ -222,7 +222,7 @@ flowchart TD
 
 <a id="ciscenje"></a>
 
-## 6. 🧹 Čišćenje podataka
+## 6. Čišćenje podataka
 
 Pre statističke analize i treniranja modela proveravamo kvalitet prikupljenih podataka.
 
@@ -285,7 +285,7 @@ Proveravamo da li postoje negativne koncentracije zagađivača, negativne količ
 
 <a id="eda"></a>
 
-## 7. 📈 Eksplorativna analiza podataka (EDA)
+## 7. Eksplorativna analiza podataka (EDA)
 
 Eksplorativnu analizu koristimo za razumevanje raspodele podataka, identifikovanje obrazaca i obrazlaganje izbora ulaznih karakteristika.
 
@@ -343,7 +343,7 @@ Zbog toga povezanost meteoroloških veličina dodatno proveravamo kroz modele ma
 
 <a id="feature-engineering"></a>
 
-## 8. 🛠️ Feature Engineering
+## 8. Feature Engineering
 
 Tokom ove faze formiramo dodatne ulazne karakteristike kojima predstavljamo vremensku i prostornu zavisnost podataka.
 
@@ -445,7 +445,7 @@ Ovim postupkom ispitujemo da li merenja sa drugih lokacija mogu doprineti kvalit
 
 <a id="feature-selection"></a>
 
-## 9. 🔍 Feature Selection
+## 9. Feature Selection
 
 Izbor ulaznih karakteristika realizujemo eksperimentalnim poređenjem različitih grupa ulaza.
 
@@ -477,7 +477,7 @@ Mala razlika između grupa D i E predstavlja razlog za dodatno ispitivanje dopri
 
 <a id="vremenska-podela"></a>
 
-## 10. ⏳ Vremenska podela podataka
+## 10. Vremenska podela podataka
 
 Pošto analiziramo vremenske nizove, podatke delimo hronološkim redosledom.
 
@@ -506,7 +506,7 @@ Za definisanje vremenskog validacionog perioda koristimo `PredefinedSplit` iz bi
 
 <a id="modeli"></a>
 
-## 11. 🤖 Modeli mašinskog učenja
+## 11. Modeli mašinskog učenja
 
 U okviru projekta implementiramo tri algoritma mašinskog učenja i referentni model postojanosti.
 
@@ -632,7 +632,7 @@ Za MAE i RMSE poželjne su manje vrednosti, dok je za R² poželjna vrednost št
 
 <a id="rezultati"></a>
 
-## 13. 🏆 Rezultati modela
+## 13. Rezultati modela
 
 Sve modele ocenjujemo na istih **95.477 testnih primera**.
 
@@ -660,7 +660,7 @@ Prema ovom kriterijumu najbolji rezultat ostvaruje **HistGradientBoostingRegress
 
 | Pokazatelj | Ostvareni rezultat |
 |---|---:|
-| 🥇 Najmanji MAE | **9,3808 µg/m³** |
+| Najmanji MAE | **9,3808 µg/m³** |
 | RMSE izabranog modela | 18,1955 µg/m³ |
 | R² izabranog modela | 0,9525 |
 | Poboljšanje u odnosu na Baseline | **7,55%** |
@@ -723,7 +723,7 @@ Rezultati ukazuju na mali dodatni doprinos prostornih karakteristika u posmatran
 
 <a id="ekstremi"></a>
 
-## 14. 🚨 Analiza ekstremnog zagađenja
+## 14. Analiza ekstremnog zagađenja
 
 Posebnu pažnju posvećujemo kvalitetu predviđanja tokom perioda izrazito visokog zagađenja vazduha.
 
@@ -771,7 +771,7 @@ Za razvoj sistema ranog upozoravanja potrebno je dodatno ispitati modele specija
 
 <a id="predikcija"></a>
 
-## 15. 🔮 Primer predviđanja za zadate parametre
+## 15. Primer predviđanja za zadate parametre
 
 U okviru projekta implementiramo funkciju koja omogućava formiranje ulaznih karakteristika na osnovu ručno zadatih meteoroloških parametara i istorijskih merenja.
 
@@ -855,7 +855,7 @@ Dobijene vrednosti predstavljaju reakciju modela na zadate parametre i ne predst
 
 <a id="zakljucak"></a>
 
-## 16. 📝 Zaključak
+## 16. Zaključak
 
 U okviru ovog projekta analizirali smo 420.768 satnih zapisa prikupljenih sa 12 mernih stanica na teritoriji Pekinga tokom četvorogodišnjeg perioda.
 
@@ -904,7 +904,7 @@ Analizom ekstremnih koncentracija utvrdili smo da modeli imaju poteškoća pri p
 
 ---
 
-## 17. 💻 Korišćene tehnologije
+## 17. Korišćene tehnologije
 
 | Tehnologija | Namena |
 |---|---|
@@ -923,7 +923,7 @@ Analizom ekstremnih koncentracija utvrdili smo da modeli imaju poteškoća pri p
 
 <a id="pokretanje"></a>
 
-## 18. 🚀 Pokretanje projekta
+## 18. Pokretanje projekta
 
 ### Struktura repozitorijuma
 
@@ -984,9 +984,9 @@ Projekat možemo pokrenuti i u Visual Studio Code okruženju uz instalirane Pyth
 
 Za pregled kompletnog projekta sa sačuvanim rezultatima, tabelama i grafikonima preuzimamo i otvaramo HTML datoteke u internet pregledaču.
 
-- 📓 [Jupyter Notebook](./Beijing_PM25_Projekat_1_9_faza_Final.ipynb)
-- 📊 [HTML pregled projekta](./Beijing_PM25_Pregled.html)
-- 🗺️ [Interaktivna mapa Pekinga](./Mapa_Pekinga.html)
+-  [Jupyter Notebook](./Beijing_PM25_Projekat_1_9_faza_Final.ipynb)
+- [HTML pregled projekta](./Beijing_PM25_Pregled.html)
+- [Interaktivna mapa Pekinga](./Mapa_Pekinga.html)
 
 Osnovni prikaz interaktivne mape dostupan je bez internet veze. Za opcionu uličnu podlogu OpenStreetMap potrebna je internet konekcija.
 
@@ -994,7 +994,7 @@ Osnovni prikaz interaktivne mape dostupan je bez internet veze. Za opcionu ulič
 
 <a id="literatura"></a>
 
-## 19. 📚 Literatura i izvori
+## 19. Literatura i izvori
 
 1. Chen, S. (2017). *Beijing Multi-Site Air Quality*. UCI Machine Learning Repository.  
    https://doi.org/10.24432/C5RK5G
@@ -1039,6 +1039,6 @@ Veštačka inteligencija i mašinsko učenje
 
 **Beijing PM2.5 Air Quality Prediction**
 
-*Data Science • Machine Learning • Environmental Data Analysis*
+• Machine Learning • 
 
 </div>
