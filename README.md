@@ -1027,7 +1027,7 @@ Izvorni skup podataka dostupan je pod licencom [Creative Commons Attribution 4.0
 
 <div align="center">
 
-### 👨‍💻 Autor
+### Autor
 
 **Dalibor Rajković**
 
