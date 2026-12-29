@@ -30,7 +30,7 @@ Projekat 1
 
 ---
 
-## 📑 Sadržaj
+## Sadržaj
 
 - [Opis projekta](#opis-projekta)
 - [Cilj istraživanja](#cilj-istrazivanja)
@@ -48,7 +48,6 @@ Projekat 1
 - [Analiza ekstremnog zagađenja](#ekstremi)
 - [Primer predviđanja](#predikcija)
 - [Zaključak](#zakljucak)
-- [Pokretanje projekta](#pokretanje)
 - [Literatura i izvori](#literatura)
 
 ---
@@ -595,7 +594,7 @@ HistGradientBoostingRegressor(
 
 <a id="evaluacija"></a>
 
-## 12. 📐 Evaluacija modela
+## 12. Evaluacija modela
 
 Za procenu kvaliteta regresionih modela koristimo tri osnovne metrike.
 
@@ -921,80 +920,9 @@ Analizom ekstremnih koncentracija utvrdili smo da modeli imaju poteškoća pri p
 
 ---
 
-<a id="pokretanje"></a>
-
-## 18. Pokretanje projekta
-
-### Struktura repozitorijuma
-
-| Datoteka ili direktorijum | Opis |
-|---|---|
-| `README.md` | Dokumentacija projekta |
-| `Beijing_PM25_Projekat_1_9_faza_Final.ipynb` | Kompletna Jupyter sveska |
-| `Beijing_PM25_Pregled.html` | HTML prikaz kompletnog projekta |
-| `Mapa_Pekinga.html` | Interaktivna mapa mernih stanica |
-| `data/` | Izvorne CSV datoteke i geografski podaci |
-| `data/peking.geojson` | Administrativna granica Pekinga |
-| `requirements.txt` | Potrebne Python biblioteke |
-| `Uputstvo.txt` | Uputstvo za pokretanje |
-| `Leaflet-LICENSE.txt` | Licenca biblioteke Leaflet |
-
-### 18.1. Kreiranje virtuelnog okruženja
-
-Za realizaciju projekta korišćen je Python 3.12.
-
-```bash
-python -m venv .venv
-```
-
-Aktivacija okruženja na Linux-u i macOS-u.
-
-```bash
-source .venv/bin/activate
-```
-
-Aktivacija okruženja na Windows-u kroz PowerShell.
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-### 18.2. Instalacija biblioteka
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-### 18.3. Pokretanje JupyterLab okruženja
-
-```bash
-python -m pip install jupyterlab
-python -m jupyter lab
-```
-
-Nakon pokretanja otvaramo datoteku
-
-[Beijing_PM25_Projekat_1_9_faza_Final.ipynb](./Beijing_PM25_Projekat_1_9_faza_Final.ipynb)
-
-Ćelije izvršavamo redom pomoću opcije **Run All**.
-
-Projekat možemo pokrenuti i u Visual Studio Code okruženju uz instalirane Python i Jupyter dodatke.
-
-### 18.4. Pregled bez izvršavanja koda
-
-Za pregled kompletnog projekta sa sačuvanim rezultatima, tabelama i grafikonima preuzimamo i otvaramo HTML datoteke u internet pregledaču.
-
--  [Jupyter Notebook](./Beijing_PM25_Projekat_1_9_faza_Final.ipynb)
-- [HTML pregled projekta](./Beijing_PM25_Pregled.html)
-- [Interaktivna mapa Pekinga](./Mapa_Pekinga.html)
-
-Osnovni prikaz interaktivne mape dostupan je bez internet veze. Za opcionu uličnu podlogu OpenStreetMap potrebna je internet konekcija.
-
----
-
 <a id="literatura"></a>
 
-## 19. Literatura i izvori
+## 18. Literatura i izvori
 
 1. Chen, S. (2017). *Beijing Multi-Site Air Quality*. UCI Machine Learning Repository.  
    https://doi.org/10.24432/C5RK5G
